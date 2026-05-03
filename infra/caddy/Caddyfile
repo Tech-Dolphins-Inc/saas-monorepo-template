@@ -1,0 +1,7 @@
+{
+  email {$CADDY_EMAIL:ops@example.com}
+}
+
+{$APP_DOMAIN:localhost} {
+  reverse_proxy web:3000
+}

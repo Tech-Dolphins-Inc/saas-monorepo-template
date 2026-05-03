@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "outDir": "dist",
+    "paths": {
+      "@template/config": ["../../packages/config/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts"]
+}
